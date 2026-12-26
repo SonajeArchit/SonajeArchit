@@ -4,9 +4,6 @@ Computational Biology student at UCLA (class of 2030). I use Python and R to wor
 
 ## Research
 
-**UCLA, Dr. Alvin Chan's lab** (Oct 2026 to present)<br>
-Computational analysis of metabolic cage data from time-restricted feeding studies in mice, using R, Python and CalR.
-
 **UCSF, Prof. Chinmay Purandare** (Sep 2024 to Sep 2025)<br>
 Analyzed Allen Brain Observatory Neuropixels recordings in Python to compare hippocampal (CA1) and visual cortex (VISp) neurons during a visual change detection task. [Conference abstract](https://neurocareconference.com/program/scientific-program/2027/role-of-hippocampus-in-sensory-memory-analyzing-neural-firing-responses-in-mice-during-a-visual-change-detection-task)
 
